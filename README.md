@@ -12,6 +12,7 @@ On February 15, 2024, NVD announced they would be reducing their CVE analysis ef
 - **Complete status breakdown** of all CVE states (Analyzed, Awaiting Analysis, Undergoing Analysis, Modified, Rejected, Received)
 - **Backlog metrics** showing work remaining and estimated days to clear
 - **Calendar heatmaps** visualizing daily analysis and publication rates
+- **NVD and CISA coverage**, comparing the share of each month's CVEs analyzed by NVD and scored by [CISA Vulnrichment](https://github.com/cisagov/vulnrichment)
 
 ## 🔄 Auto-Updated Every 6 Hours
 
